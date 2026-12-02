@@ -3,7 +3,7 @@
 // >>> SET THE VIDEO ID HERE once the trailer is uploaded (the part after "watch?v=" or "youtu.be/"),
 // >>> e.g. var YOUTUBE_ID = 'AbCdEfGhIjk';  It's used by both index.html and zh.html.
 // While it's empty the whole "Watch the trailer" section stays hidden.
-var YOUTUBE_ID = '';
+var YOUTUBE_ID = '2qcrP81jxJE';
 
 // Trailer facade: nothing loads from YouTube until the visitor taps play; then the poster becomes
 // the youtube-nocookie player.
